@@ -1,0 +1,24 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Local runtime & secrets
+.env
+.env.*
+!.env.example
+data/
+
+# Terraform state & provider caches (never commit state to public repos)
+infra/**/.terraform/
+infra/**/*.tfstate
+infra/**/*.tfstate.*
+infra/**/*.tfvars
+
+# OS files
+.DS_Store
